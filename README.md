@@ -1,20 +1,28 @@
-# Programming Pathshala Clone
+# Programming Pathshala Landing Page Clone
 
-A responsive frontend clone of the Programming Pathshala website served with Flask.
+A responsive clone of the Programming Pathshala landing page, made to practise CSS.
 
 ## Features
-- Landing page layout with partner company logos, course cards, and responsive media queries
-- Health check endpoint (`/health`)
 
-## Tech Stack
-- Python
-- Flask
-- HTML / CSS
+- Company logos, course cards
+- Responsive layout
+- `/health` endpoint
 
-## How to Run
+## Built with
+
+HTML, CSS, Flask
+
+## Run locally
+
 ```bash
+git clone https://github.com/ykxx9/programming-pathshala.git
+cd programming-pathshala
 pip install -r requirements.txt
 python app.py
 ```
 
-Open `http://127.0.0.1:4040` in your browser.
+Then open http://127.0.0.1:4040
+
+## Good to know
+
+- A practice clone, not affiliated with Programming Pathshala. Logos belong to their owners.

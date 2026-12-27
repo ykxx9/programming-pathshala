@@ -1,3 +1,4 @@
+import os
 from flask import Flask, render_template
 
 app = Flask(
@@ -16,4 +17,4 @@ def health():
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=4040, debug=True)
+    app.run(port=int(os.getenv("PORT", 4040)), debug=os.getenv("FLASK_DEBUG") == "1")
