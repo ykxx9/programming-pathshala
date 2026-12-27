@@ -1,5 +1,9 @@
 # Programming Pathshala Landing Page Clone
 
+**Live demo:** https://programming-pathshala.onrender.com
+
+_Hosted on Render's free plan, so the first load can take about a minute._
+
 A responsive clone of the Programming Pathshala landing page, made to practise CSS.
 
 ## Features
